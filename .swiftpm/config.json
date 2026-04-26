@@ -1,0 +1,5 @@
+{
+  "exclude": [
+    "UpdaterScripts/SwiftUpdater"
+  ]
+}
